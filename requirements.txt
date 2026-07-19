@@ -1,0 +1,7 @@
+scrapy
+qdrant-client
+sentence-transformers
+transformers
+datasets
+beautifulsoup4
+python-dotenv
